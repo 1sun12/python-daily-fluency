@@ -1,2 +1,13 @@
 # python-daily-fluency
-I am starting to learn Python, since the ROI for the language is very practical, and also to step away from using AI tools so much.
+I like to write code, myself, by hand :)
+
+AI coding tools have been very intriguing to experiment and work with, but that doesn't stop me from being curious.
+
+But AI tools only appear to multiply the knowledge you already possess, not supplement it, so it's important not to atrophy.
+
+You should never let your desire to learn go unfulfilled, or you risk a meek life.
+
+I end here.
+
+> A little learning is a dangerous thing; Drink deep, or taste not the Pierian spring.
+> - Alexander Pope
